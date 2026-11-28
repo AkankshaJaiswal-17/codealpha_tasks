@@ -200,5 +200,32 @@ Final Dataset:
 
 Status: Feature selection and preprocessing completed.
 
+### 9 – Logistic Regression Model Training
+
+- Created the first classification model using Logistic Regression.
+- Loaded the saved preprocessing pipeline.
+- Recreated the stratified 80:20 train-test split.
+- Applied the fitted preprocessing pipeline to training and testing data.
+- Trained Logistic Regression with "class_weight="balanced"".
+- Generated class predictions and default probabilities.
+- Evaluated the model using accuracy, precision, recall, F1-score and ROC-AUC.
+- Generated and analysed the confusion matrix.
+- Saved the trained model as "logistic_regression_model.pkl".
+
+Model Performance:
+
+Metric| Score
+Accuracy| 56.78%
+Default Precision| 0.28
+Default Recall| 0.64
+Default F1-score| 0.39
+ROC-AUC| 0.627
+
+Observation:
+
+The model identified approximately 64% of actual default cases, but its default-class precision was low at 0.28. This indicates that many non-default cases were incorrectly classified as defaults.
+
+Conclusion: Logistic Regression established the initial baseline for comparing classification algorithms. Further model evaluation and improvement are required.
+
 ## Daily Learning
 More updates will be added as the internship progresses.
