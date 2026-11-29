@@ -227,5 +227,30 @@ The model identified approximately 64% of actual default cases, but its default-
 
 Conclusion: Logistic Regression established the initial baseline for comparing classification algorithms. Further model evaluation and improvement are required.
 
+### Day 10 – Decision Tree Model Training and Evaluation
+
+- Implemented Decision Tree Classifier using Scikit-learn.
+- Applied the saved preprocessing pipeline.
+- Used an 80:20 stratified train-test split.
+- Configured maximum tree depth and minimum sample constraints.
+- Trained the Decision Tree model.
+- Generated predictions and default probabilities.
+- Evaluated the model using classification metrics and confusion matrix.
+- Compared its performance with Logistic Regression.
+- Saved the trained model as "decision_tree_model.pkl".
+
+Decision Tree Performance:
+
+Metric| Score
+Accuracy| 55.29%
+Default Precision| 0.27
+Default Recall| 0.63
+Default F1-score| 0.38
+ROC-AUC| 0.6084
+
+Observation: Logistic Regression performed slightly better than Decision Tree across the evaluated metrics. The Decision Tree model did not improve the initial baseline.
+
+Status: Decision Tree training and evaluation completed.
+
 ## Daily Learning
 More updates will be added as the internship progresses.
