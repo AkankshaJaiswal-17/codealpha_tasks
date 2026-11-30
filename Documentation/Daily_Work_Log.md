@@ -252,5 +252,24 @@ Observation: Logistic Regression performed slightly better than Decision Tree ac
 
 Status: Decision Tree training and evaluation completed.
 
+### Day 11 – Random Forest Model
+
+- Loaded the preprocessed training dataset.
+- Reused the existing preprocessing pipeline.
+- Trained a Random Forest classifier.
+- Generated predictions and default probabilities.
+- Evaluated the model using accuracy, precision, recall and F1-score.
+- Calculated the ROC-AUC score.
+- Compared results with Logistic Regression and Decision Tree.
+
+**Results:**
+- Accuracy: 57.36%
+- Default Precision: 0.28
+- Default Recall: 0.64
+- Default F1-score: 0.39
+- ROC-AUC: 0.6369
+
+**Observation:** Random Forest achieved the highest accuracy and ROC-AUC among the three baseline models.
+
 ## Daily Learning
 More updates will be added as the internship progresses.
