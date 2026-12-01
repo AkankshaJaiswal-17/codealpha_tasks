@@ -271,5 +271,16 @@ Status: Decision Tree training and evaluation completed.
 
 **Observation:** Random Forest achieved the highest accuracy and ROC-AUC among the three baseline models.
 
+### Day 12 – Model Comparison and Performance Analysis
+
+- Compared Logistic Regression, Decision Tree and Random Forest.
+- Created a model comparison DataFrame.
+- Evaluated accuracy, precision, recall, F1-score and ROC-AUC.
+- Identified Random Forest as the best-performing baseline model.
+- Saved model comparison results in CSV format.
+- Created a ROC-AUC comparison chart.
+
+**Observation:** Random Forest achieved the highest ROC-AUC score of 0.6369 and accuracy of 57.36% among the three baseline models.
+
 ## Daily Learning
 More updates will be added as the internship progresses.
