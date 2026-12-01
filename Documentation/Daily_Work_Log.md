@@ -282,5 +282,69 @@ Status: Decision Tree training and evaluation completed.
 
 **Observation:** Random Forest achieved the highest ROC-AUC score of 0.6369 and accuracy of 57.36% among the three baseline models.
 
+### Day 13 – Random Forest Hyperparameter Tuning
+
+- Implemented RandomizedSearchCV.
+- Tested 4 hyperparameter configurations using 3-fold cross-validation.
+- Selected the best Random Forest configuration.
+- Evaluated the tuned model on the test dataset.
+- Compared tuned results with the baseline model.
+- Saved the tuned model as tuned_random_forest_model.pkl.
+
+**Best Parameters:**
+- n_estimators: 150
+- max_depth: 15
+- min_samples_split: 20
+- min_samples_leaf: 15
+- max_features: sqrt
+
+**Cross-Validation ROC-AUC:** 0.6411
+
+**Test Results:**
+- Accuracy: 58.60%
+- Default Precision: 0.29
+- Default Recall: 0.62
+- Default F1-score: 0.39
+- ROC-AUC: 0.6381
+
+**Observation:** The tuned Random Forest showed a modest improvement over the baseline model in accuracy and ROC-AUC. Further improvement is required.
+
+Additional Tasks – Day 13
+
+1. Feature Importance Analysis
+
+- Analyzed the importance of features using the tuned Random Forest model.
+- Identified the top 15 important features.
+- LTV, Disbursed Amount and PERFORM_CNS.SCORE were the top 3 features.
+- Generated and saved the feature importance chart.
+
+2. Confusion Matrix Visualization
+
+- Created a visual confusion matrix for the tuned Random Forest model.
+- True Negative: 21,078
+- False Positive: 15,431
+- False Negative: 3,872
+- True Positive: 6,250
+
+3. Model Error Analysis
+
+- Analyzed correct and incorrect model predictions.
+- Correct No Default: 21,078 (45.20%)
+- False Positive: 15,431 (33.09%)
+- Correct Default: 6,250 (13.40%)
+- False Negative: 3,872 (8.30%)
+- Observed that the model still misses some actual loan default cases.
+
+Files Generated:
+
+- "feature_importance.csv"
+- "feature_importance_chart.png"
+- "confusion_matrix_chart.png"
+- "error_analysis_summary.csv"
+
+Day 13 Outcome:
+
+Completed hyperparameter tuning, feature importance analysis, confusion matrix visualization and model error analysis. The tuned Random Forest model achieved 58.60% accuracy and 0.6381 ROC-AUC on the test dataset.
+
 ## Daily Learning
 More updates will be added as the internship progresses.
