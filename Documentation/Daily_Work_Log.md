@@ -346,5 +346,17 @@ Day 13 Outcome:
 
 Completed hyperparameter tuning, feature importance analysis, confusion matrix visualization and model error analysis. The tuned Random Forest model achieved 58.60% accuracy and 0.6381 ROC-AUC on the test dataset.
 
+### Day 14 – Final Model Comparison
+
+Compared four machine learning models: Logistic Regression, Decision Tree, Random Forest, and Tuned Random Forest.
+
+The Tuned Random Forest achieved the highest accuracy of 58.60% and ROC-AUC of 0.6381.
+
+Although tuning improved accuracy and ROC-AUC, the default class recall decreased slightly from 0.64 to 0.62 compared with the baseline Random Forest.
+
+Conclusion: Tuned Random Forest was selected as the best overall candidate based on the comparison metrics. However, its performance remains moderate and further improvement is possible.
+
+The final comparison chart was saved as "final_model_comparison.png".
+
 ## Daily Learning
 More updates will be added as the internship progresses.
