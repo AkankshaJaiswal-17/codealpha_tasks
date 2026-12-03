@@ -358,5 +358,15 @@ Conclusion: Tuned Random Forest was selected as the best overall candidate based
 
 The final comparison chart was saved as "final_model_comparison.png".
 
+### Day 15 – Final Test Evaluation
+
+Evaluated the Tuned Random Forest model on the held-out test dataset using the default threshold (0.50) and optimized threshold (0.4594).
+
+The default threshold achieved 58.60% accuracy and 61.75% recall for the default class. The optimized threshold increased recall to 73.34% and slightly improved the F1-score to 0.3991, but accuracy decreased to 52.06%.
+
+The ROC-AUC remained 0.6381 for both thresholds. The results demonstrate a trade-off between identifying more potential defaults and reducing false positive predictions.
+
+Final test results were saved in "day15_final_test_results.csv".
+
 ## Daily Learning
 More updates will be added as the internship progresses.
