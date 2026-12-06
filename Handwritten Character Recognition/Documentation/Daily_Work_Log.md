@@ -34,3 +34,28 @@ Model Testing Results:
 - Model Test: PASSED
 
 Status: CNN architecture implemented and successfully tested.
+
+Day 3 – Data Preparation and Training Pipeline
+
+Tasks Completed:
+
+1. Located the existing EMNIST Balanced dataset.
+2. Created "src/dataset_loader.py".
+3. Applied image tensor conversion and orientation preprocessing.
+4. Created training and testing DataLoaders.
+5. Verified 112,800 training samples and 18,800 testing samples.
+6. Verified 47 character classes.
+7. Tested batch dimensions: (64, 1, 28, 28).
+8. Integrated the DataLoader with the CNN model.
+9. Configured CrossEntropyLoss and Adam optimizer.
+10. Verified CPU training configuration.
+
+Training Configuration:
+
+- Batch Size: 64
+- Optimizer: Adam
+- Learning Rate: 0.001
+- Loss Function: CrossEntropyLoss
+- Device: CPU
+
+Status: Data preparation and training configuration completed successfully. Model training is pending.

@@ -75,3 +75,26 @@ Updated Progress
 Project Status
 
 CNN architecture completed. Model training and evaluation are pending.
+
+Day 3 – Data Preparation and Training Pipeline
+
+Tasks Completed:
+
+- Created "src/dataset_loader.py".
+- Loaded EMNIST Balanced training and testing datasets.
+- Applied image preprocessing and orientation correction.
+- Created DataLoaders with batch size 64.
+- Verified 112,800 training samples and 18,800 testing samples.
+- Verified all 47 character classes.
+- Tested CNN and DataLoader integration.
+- Configured CrossEntropyLoss and Adam optimizer.
+
+Training Configuration:
+
+- Batch Size: 64
+- Optimizer: Adam
+- Learning Rate: 0.001
+- Loss Function: CrossEntropyLoss
+- Device: CPU
+
+Current Status: Data preparation and training configuration completed. Model training is pending.
