@@ -26,3 +26,11 @@ Thumbs.db
 
 # Saved prepocessor
 *.pkl
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.h5
+
+# Temporary files
+*.log

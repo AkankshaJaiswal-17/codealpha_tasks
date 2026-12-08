@@ -60,22 +60,80 @@ Training Configuration:
 
 Status: Data preparation and training configuration completed successfully. Model training is pending.
 
-## Day 4 – CNN Model Training and Visualization
+Day 4 – CNN Model Training, Evaluation and Performance Analysis
 
-- Implemented the CNN training loop.
-- Trained the model for 5 epochs using EMNIST Balanced dataset.
-- Used CrossEntropyLoss and Adam optimizer.
-- Achieved 85.56% training accuracy.
-- Saved trained model as emnist_cnn.pth.
-- Saved training history in JSON format.
-- Generated training loss and accuracy graphs.
+1. CNN Model Training
 
-### Training Results
-- Epochs: 5
-- Final Training Loss: 0.4133
-- Final Training Accuracy: 85.56%
+- Implemented a complete CNN training loop using PyTorch.
+- Trained the model on the EMNIST Balanced dataset.
+- Used CrossEntropyLoss as the loss function.
+- Used Adam optimizer with a learning rate of 0.001.
+- Completed 5 training epochs on CPU.
+- Saved the trained model weights locally.
 
-### Output Files
-- models/emnist_cnn.pth
-- outputs/training_history.json
-- outputs/training_performance.png
+2. Training Results
+
+Epoch| Training Loss| Training Accuracy
+1| 0.9488| 70.67%
+2| 0.5680| 80.99%
+3| 0.4965| 83.21%
+4| 0.4502| 84.46%
+5| 0.4133| 85.56%
+
+3. Training Visualization
+
+- Generated training loss graph.
+- Generated training accuracy graph.
+- Saved the combined training performance visualization.
+
+4. Model Evaluation
+
+- Loaded the trained CNN model.
+- Evaluated the model on 18,800 unseen test images.
+- Calculated accuracy, weighted precision, weighted recall and weighted F1-score.
+- Generated a classification report for all 47 classes.
+
+5. Evaluation Results
+
+Metric| Result
+Test Accuracy| 87.25%
+Weighted Precision| 0.8740
+Weighted Recall| 0.8725
+Weighted F1-Score| 0.8720
+Test Samples| 18,800
+
+6. Confusion Matrix Analysis
+
+- Generated the confusion matrix using test predictions.
+- Created a heatmap visualization.
+- Analyzed correct and incorrect character classifications.
+
+7. Misclassified Samples Analysis
+
+- Identified incorrectly classified test samples.
+- Visualized up to 25 misclassified handwritten characters.
+- Displayed actual and predicted labels for comparison.
+
+8. Files Created
+
+Source Code:
+
+- "src/train.py"
+- "src/plot_training.py"
+- "src/evaluate.py"
+- "src/plot_confusion_matrix.py"
+- "src/analyze_errors.py"
+
+Model and Outputs:
+
+- "models/emnist_cnn.pth" (stored locally)
+- "outputs/training_history.json"
+- "outputs/training_performance.png"
+- "outputs/evaluation_metrics.json"
+- "outputs/confusion_matrix.npy"
+- "outputs/confusion_matrix.png"
+- "outputs/misclassified_samples.png"
+
+9. Outcome
+
+Successfully trained and evaluated a CNN-based handwritten character recognition model using the EMNIST Balanced dataset. The model achieved 85.56% training accuracy and 87.25% test accuracy. Training performance graphs, evaluation metrics, confusion matrix and misclassified sample visualizations were generated successfully.
