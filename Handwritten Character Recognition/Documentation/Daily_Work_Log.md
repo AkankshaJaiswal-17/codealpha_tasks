@@ -137,3 +137,30 @@ Model and Outputs:
 9. Outcome
 
 Successfully trained and evaluated a CNN-based handwritten character recognition model using the EMNIST Balanced dataset. The model achieved 85.56% training accuracy and 87.25% test accuracy. Training performance graphs, evaluation metrics, confusion matrix and misclassified sample visualizations were generated successfully.
+
+Day 5 – Prediction System and Multiple Sample Testing
+
+Tasks Completed
+
+- Created "src/predict.py" to load the trained CNN model and predict handwritten characters.
+- Displayed actual character, predicted character, and prediction confidence.
+- Generated a sample prediction visualization.
+- Created "src/test_predictions.py" to test multiple handwritten samples.
+- Tested 12 samples from the EMNIST Balanced test dataset.
+- Generated a visualization comparing actual and predicted characters.
+
+Results
+
+- Single sample prediction: Correct (97.72% confidence).
+- Multiple sample predictions: 12 out of 12 correct.
+- Sample accuracy: 100%.
+- Overall test accuracy from model evaluation: 87.25%.
+
+Output Files
+
+- "outputs/sample_prediction.png"
+- "outputs/multiple_predictions.png"
+
+Status
+
+Prediction system and multiple-sample testing completed successfully.
