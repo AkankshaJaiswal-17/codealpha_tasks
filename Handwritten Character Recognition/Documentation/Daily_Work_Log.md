@@ -59,3 +59,23 @@ Training Configuration:
 - Device: CPU
 
 Status: Data preparation and training configuration completed successfully. Model training is pending.
+
+## Day 4 – CNN Model Training and Visualization
+
+- Implemented the CNN training loop.
+- Trained the model for 5 epochs using EMNIST Balanced dataset.
+- Used CrossEntropyLoss and Adam optimizer.
+- Achieved 85.56% training accuracy.
+- Saved trained model as emnist_cnn.pth.
+- Saved training history in JSON format.
+- Generated training loss and accuracy graphs.
+
+### Training Results
+- Epochs: 5
+- Final Training Loss: 0.4133
+- Final Training Accuracy: 85.56%
+
+### Output Files
+- models/emnist_cnn.pth
+- outputs/training_history.json
+- outputs/training_performance.png
